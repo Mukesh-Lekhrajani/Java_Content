@@ -14,6 +14,7 @@ public class Connect_MSAccess {
 			   while (rs.next())
 			   {
 				   System.out.println(rs.getString("Stu_Name"));
+				   System.out.println(rs.getString("The Student Name"));
 			   }
 
 			   conn.close();
